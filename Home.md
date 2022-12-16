@@ -1,7 +1,7 @@
 Aplicativo para acompanhamento de objetivos de aprendizagem.
 
-Layout tela de objetivos do aluno: [https://mambee-ifpi-picos.github.io/vereda/](https://mambee-ifpi-picos.github.io/vereda/)
-Layout tela de cadastro de cursos e objetivos do professor: [https://www.autodraw.com/share/TZXOM60MC76V](https://www.autodraw.com/share/TZXOM60MC76V)
+- Layout tela de objetivos do aluno: [https://mambee-ifpi-picos.github.io/vereda/](https://mambee-ifpi-picos.github.io/vereda/)
+- Layout tela de cadastro de cursos e objetivos do professor: [https://www.autodraw.com/share/TZXOM60MC76V](https://www.autodraw.com/share/TZXOM60MC76V)
 
 Modelagem de banco de dados:
 
